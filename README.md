@@ -8,6 +8,7 @@ This repository contains the implementation, analysis, and documentation for the
 The project demonstrates the lifecycle of Bitcoin transactions in a regtest environment, transitioning from manual bitcoin-cli operations to automated Python RPC scripting.
 
 👤 Team Members (Team: Jai Satoshi)
+
 Harsha Vardhan Bonu – 240001020
 
 Shashvat Sharma - 240005043
